@@ -1,0 +1,14 @@
+name: Kosz
+version: 1.0
+main: pl.kosz.Kosz
+api-version: "1.13"
+description: Komenda /kosz otwiera kosz, zawartość znika po zamknięciu.
+commands:
+  kosz:
+    description: Otwiera kosz na śmieci
+    usage: /kosz
+    permission: kosz.use
+permissions:
+  kosz.use:
+    description: Pozwala używać /kosz
+    default: true
